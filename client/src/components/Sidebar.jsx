@@ -1,5 +1,7 @@
 import { NavLink } from "react-router-dom";
 import {BookText, BrainCircuit, ChartArea, ChartColumnBig, ClockArrowUp, House, Settings} from 'lucide-react'
+import SocialSparkLogo from "../assets/SOCIALSPARK_logo.png";
+import SocialSparkLogo2 from "../assets/SOCIALSPARK_logo (2).png";
 const Sidebar = () => {
   const linkClass =
     "flex items-center gap-3 p-2 rounded-lg transition";
@@ -9,8 +11,8 @@ const Sidebar = () => {
       
       {/* Top */}
       <div>
-        <div className="p-5 text-2xl font-bold ">
-          🚀 SaaS AI
+        <div className="p-2 text-lg bg-purple-950 text-emerald-50 font-bold flex gap-2 items-center">
+       <img src={SocialSparkLogo2} width={50} /> SocialSpark
         </div>
 
         <nav className="p-4 space-y-2">
