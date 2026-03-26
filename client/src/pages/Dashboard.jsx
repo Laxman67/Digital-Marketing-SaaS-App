@@ -43,13 +43,13 @@ const Dashboard = () => {
         {dashboardLayout !== 'mobile' && dashboardLayout !== 'split' && (
           <div className="mb-6">
             <div className="flex justify-between items-center">
-              <div>
+              {/* <div>
                 <h1 className="text-2xl font-bold text-gray-900">Dashboard</h1>
                 <p className="text-gray-600">Welcome back! Here's your social media overview</p>
-              </div>
-              <DashboardLayoutSelector 
-                currentLayout={dashboardLayout} 
-                onLayoutChange={setDashboardLayout} 
+              </div> */}
+              <DashboardLayoutSelector
+                currentLayout={dashboardLayout}
+                onLayoutChange={setDashboardLayout}
               />
             </div>
           </div>
@@ -60,8 +60,8 @@ const Dashboard = () => {
           <div className="mb-6">
             <div className="flex items-center gap-4">
               <label className="text-sm font-medium text-gray-700">Client:</label>
-              <select 
-                value={selectedClient} 
+              <select
+                value={selectedClient}
                 onChange={(e) => setSelectedClient(e.target.value)}
                 className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
               >

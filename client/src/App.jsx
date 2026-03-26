@@ -5,6 +5,7 @@ import Scheduler from './pages/Scheduler';
 import Posts from './pages/Posts';
 import Analytics from './pages/Analytics';
 import SettingPage from './pages/SettingPage';
+import Socials from './pages/Socials';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Route path="/scheduler" element={<Scheduler />} />
         <Route path="/posts" element={<Posts />} />
         <Route path="/analytics" element={<Analytics />} />
+        <Route path="/socials" element={<Socials />} />
         <Route path="/settings" element={<SettingPage />} />
       </Routes>
     </BrowserRouter>

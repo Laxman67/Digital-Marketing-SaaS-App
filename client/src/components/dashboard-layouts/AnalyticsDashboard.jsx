@@ -11,7 +11,7 @@ const AnalyticsDashboard = () => {
   const heatmapData = () => {
     const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
     const hours = [6, 9, 12, 15, 18, 21];
-    
+
     return days.map(day => ({
       day,
       hours: hours.map(hour => ({
@@ -44,7 +44,7 @@ const AnalyticsDashboard = () => {
             <TrendingUp className="w-5 h-5 text-blue-500" />
             Followers Growth
           </h3>
-          <div className="h-64 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-lg flex items-center justify-center">
+          <div className="h-64 bg-linear-to-br from-blue-50 to-indigo-100 rounded-lg flex items-center justify-center">
             <div className="text-center">
               <BarChart3 className="w-16 h-16 mx-auto mb-2 text-blue-400" />
               <p className="text-gray-600">Growth Chart Visualization</p>
@@ -95,7 +95,7 @@ const AnalyticsDashboard = () => {
                   {day}
                 </div>
               ))}
-              
+
               {[6, 9, 12, 15, 18, 21].map(hour => (
                 <React.Fragment key={hour}>
                   <div className="text-sm text-gray-600">{hour}:00</div>
